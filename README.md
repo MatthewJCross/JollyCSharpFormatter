@@ -212,3 +212,34 @@ MIT License
 ```
 
 See the repository's `LICENSE` file for the complete license terms.
+
+## Folder formatting
+
+Open Folder (or drop a folder) recursively loads C# files into paired tabs and formats them with the selected options. Build/cache directories and common generated C# files are excluded. Select either tab to view both versions. Format applies to the selected file; Format All reapplies options to every file. An asterisk indicates formatted changes; error and reformat markers indicate files that cannot yet be saved. Save writes the selected file; Save All confirms and writes changed, successfully formatted files. Files changed externally are rejected. File-scoped namespaces are converted to block namespaces. Blank line between members separates functions when enabled.
+
+### Diagnostic navigation
+
+Double-click a diagnostic (or select it and press Enter) to jump to its source span in the original or formatted editor. Invalid formatted previews are retained for inspection but cannot be saved. Reformat after editing to refresh diagnostic positions.
+
+### Formatter safety update
+
+Overlapping and duplicate text edits are now rejected against the original snapshot. Only whitespace edits are accepted in text passes. Block lambdas are not collapsed by single-line call formatting. String concatenation rewriting is disabled. Roslyn reindents the output and a final syntax/token/comment equivalence check blocks unsafe changes. Windows build and regression testing are still required.
+
+### Namespace spacing
+
+A single blank line is enforced between the final top-level using directive and the following namespace when the intervening text is whitespace only. Comments and directives are left intact.
+
+### Explorer selection and compact properties
+
+Click a filename to view its source and diagnostics; click only the checkbox to change batch inclusion. Double-click a failed filename to navigate to its first source diagnostic when available. Simple auto-properties and interface properties stay on one line. Safety-check failures without a source location display their actual message.
+
+### Validation diagnostics
+
+Safety checks compare reparsed syntax, exact token kinds and text, and protected trivia. Failures identify the specific check and first differing token where applicable. Interface signatures remain compact; separate types receive blank lines.
+
+### Namespace validation correction (1.1.1)
+Compare the converted Roslyn syntax tree directly, preserve original comments and remove excess blank lines inside namespaces. Clean and rebuild before testing.
+
+### 1.1.2 structural validation
+
+Compares syntax kinds, ordered children, token text and missing-token state independently of trivia. Existing token, comment and syntax diagnostics checks remain mandatory. Structural failures report the exact tree path and mismatch.

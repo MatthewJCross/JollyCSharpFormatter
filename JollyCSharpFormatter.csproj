@@ -5,6 +5,7 @@
     <UseWPF>true</UseWPF>
     <Nullable>enable</Nullable>
     <ImplicitUsings>enable</ImplicitUsings>
+    <Version>1.1.2</Version>
     <AssemblyName>JollyCSharpFormatter</AssemblyName>
     <RootNamespace>JollyCSharpFormatter</RootNamespace>
     <ApplicationIcon>Resources\CSharpFormatter.ico</ApplicationIcon>

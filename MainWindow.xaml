@@ -1,7 +1,7 @@
 <Window x:Class="JollyCSharpFormatter.MainWindow"
 		xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
 		xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-		Title="Jolly C# Formatter" Width="1600"	Height="950" MinWidth="1000" MinHeight="600" Foreground="#E8E8E8" Background="Transparent" WindowStyle="None" AllowsTransparency="True"
+		Title="Jolly C# Formatter" Width="1700"	Height="950" MinWidth="1250" MinHeight="600" Foreground="#E8E8E8" Background="Transparent" WindowStyle="None" AllowsTransparency="True"
         AllowDrop="True"	PreviewDragOver="Window_PreviewDragOver" PreviewDrop="Window_PreviewDrop" StateChanged="Window_StateChanged">
     <WindowChrome.WindowChrome>
         <WindowChrome CaptionHeight="34" />
@@ -67,10 +67,13 @@
                 <Image Grid.Column="0" Source="/CSharpFormatter.png" Width="32" Height="32" Margin="0,0,10,0" Stretch="Uniform" VerticalAlignment="Center"/>
                 <TextBlock Grid.Column="1" Text="Jolly C# Formatter" FontSize="22" FontWeight="SemiBold" VerticalAlignment="Center"/>
                 <StackPanel Grid.Column="2" Orientation="Horizontal" Margin="20,0,0,0" VerticalAlignment="Center">
-                    <Button Content="Open" Click="Open_Click" Style="{StaticResource RoundButton}" WindowChrome.IsHitTestVisibleInChrome="True"/>
+                    <Button Content="Open File" Click="Open_Click" Style="{StaticResource RoundButton}" WindowChrome.IsHitTestVisibleInChrome="True"/>
+                    <Button Content="Open Folder" Click="OpenFolder_Click" Style="{StaticResource RoundButton}" WindowChrome.IsHitTestVisibleInChrome="True" Width="90"/>
+                    <Button Content="Format All" Click="FormatAll_Click" Style="{StaticResource RoundButton}" WindowChrome.IsHitTestVisibleInChrome="True"/>
                     <Button Content="Format" Click="Format_Click" Style="{StaticResource RoundButton}" WindowChrome.IsHitTestVisibleInChrome="True"/>
                     <Button Content="Copy" Click="Copy_Click" Style="{StaticResource RoundButton}" WindowChrome.IsHitTestVisibleInChrome="True"/>
                     <Button Content="Save" Click="Save_Click" Style="{StaticResource RoundButton}" WindowChrome.IsHitTestVisibleInChrome="True"/>
+                    <Button Content="Save All" Click="SaveAll_Click" Style="{StaticResource RoundButton}" WindowChrome.IsHitTestVisibleInChrome="True"/>
                     <Button Content="Save As" Click="SaveAs_Click" Style="{StaticResource RoundButton}" WindowChrome.IsHitTestVisibleInChrome="True"/>
                 </StackPanel>
 
@@ -101,44 +104,50 @@
                 </Border>
             </Expander>
 
-            <!-- Editors -->
             <Grid Grid.Row="2">
                 <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="260" MinWidth="150"/>
+                    <ColumnDefinition Width="6"/>
                     <ColumnDefinition Width="*"/>
                     <ColumnDefinition Width="6"/>
                     <ColumnDefinition Width="*"/>
                 </Grid.ColumnDefinitions>
-
-                <!-- Original -->
-                <Grid Grid.Column="0">
-                    <Grid.RowDefinitions>
-                        <RowDefinition Height="Auto"/>
-                        <RowDefinition Height="*"/>
-                    </Grid.RowDefinitions>
-
-                    <TextBlock Text="ORIGINAL" FontWeight="SemiBold" Margin="0,0,0,5"/>
-                    <TextBox x:Name="OriginalEditor" Grid.Row="1" TextChanged="OriginalEditor_TextChanged" Loaded="Editor_Loaded" VerticalScrollBarVisibility="Visible" HorizontalScrollBarVisibility="Auto"/>
-                </Grid>
-
-                <!-- Splitter -->
-                <GridSplitter Grid.Column="1" HorizontalAlignment="Stretch" VerticalAlignment="Stretch" Background="#404040"/>
-
-                <!-- Reformatted -->
-                <Grid Grid.Column="2">
-                    <Grid.RowDefinitions>
-                        <RowDefinition Height="Auto"/>
-                        <RowDefinition Height="*"/>
-                    </Grid.RowDefinitions>
-
-                    <TextBlock Text="REFORMATTED" FontWeight="SemiBold" Margin="0,0,0,5"/>
-                    <TextBox x:Name="FormattedEditor" Grid.Row="1" Loaded="Editor_Loaded" VerticalScrollBarVisibility="Visible" HorizontalScrollBarVisibility="Auto"/>
-                </Grid>
+                <DockPanel Grid.Column="0">
+                    <StackPanel DockPanel.Dock="Top">
+                        <TextBlock Text="PROJECT EXPLORER" FontWeight="Bold"/>
+                        <TextBox x:Name="SearchBox" TextChanged="Filter_Changed" ToolTip="Search filenames" AcceptsReturn="False" Height="28"/>
+                        <CheckBox x:Name="ModifiedOnly" Content="Modified or failed only" Checked="Filter_Changed" Unchecked="Filter_Changed" Foreground="SteelBlue" Margin="0,4,0,4"/>
+                        <WrapPanel Margin="0,4,0,4">
+                            <Button Content="Expand" Click="Expand_Click"/>
+                            <Button Content="Collapse" Click="Collapse_Click"/>
+                            <Button Content="Next error" Click="NextError_Click"/>
+                        </WrapPanel>
+                        <WrapPanel>
+                            <Button Content="Save checked" Click="SaveChecked_Click"/>
+                            <Button Content="Revert" Click="Revert_Click"/>
+                            <Button Content="Revert all" Click="RevertAll_Click"/>
+                        </WrapPanel>
+                        <CheckBox x:Name="BackupOption" Content="Backup before saving" IsChecked="True"  Foreground="SteelBlue" Margin="0,4,0,4"/>
+                    </StackPanel>
+                    <TreeView x:Name="Explorer" Background="#151515" Foreground="#E8E8E8" SelectedItemChanged="Explorer_SelectedItemChanged"/>
+                </DockPanel>
+                <GridSplitter Grid.Column="1" HorizontalAlignment="Stretch" Background="#404040"/>
+                <DockPanel Grid.Column="2">
+                    <TextBlock DockPanel.Dock="Top" Text="ORIGINAL" FontWeight="Bold"/>
+                    <ContentControl x:Name="OriginalHost"/>
+                </DockPanel>
+                <GridSplitter Grid.Column="3" HorizontalAlignment="Stretch" Background="#404040"/>
+                <DockPanel Grid.Column="4">
+                    <TextBlock DockPanel.Dock="Top" Text="REFORMATTED" FontWeight="Bold"/>
+                    <ListBox x:Name="ErrorText" DockPanel.Dock="Bottom" Background="#202020" Foreground="#FF8888" MaxHeight="180" Visibility="Collapsed" MouseDoubleClick="Error_DoubleClick" KeyDown="Error_KeyDown" ToolTip="Double-click an error or press Enter to navigate" ScrollViewer.HorizontalScrollBarVisibility="Auto"/>
+                    <ContentControl x:Name="FormattedHost"/>
+                </DockPanel>
             </Grid>
 
             <!-- Status Bar -->
             <DockPanel Grid.Row="3" Margin="0,10,0,0">
                 <TextBlock x:Name="FileNameText" Text="Drop a .cs file here" VerticalAlignment="Center"/>
-                <TextBlock x:Name="StatusText" DockPanel.Dock="Right" Text="Ready" VerticalAlignment="Center"/>
+                <TextBlock x:Name="StatusText" DockPanel.Dock="Right" Text="Ready" VerticalAlignment="Center" Margin="8,0,0,0"/>
             </DockPanel>
         </Grid>
     </Border>
