@@ -180,7 +180,9 @@ namespace JollyCSharpFormatter
         {
             try
             {
-                file.Formatted.Text = CSharpFormatter.Format(file.Original.Text, options);
+                file.Formatted.Text = IsXaml(file.Path ?? file.Label)
+                    ? XamlFormatter.Format(file.Original.Text)
+                    : CSharpFormatter.Format(file.Original.Text, options);
                 file.Valid = true;
                 file.Error = null;
                 file.SyntaxError = null;
@@ -432,7 +434,7 @@ namespace JollyCSharpFormatter
         {
             var dialog = new OpenFileDialog
             {
-                Filter = "C# files (*.cs)|*.cs",
+                Filter = "Source files (*.cs;*.xaml)|*.cs;*.xaml|C# files (*.cs)|*.cs|XAML files (*.xaml)|*.xaml",
                 Multiselect = true
             };
 
@@ -450,9 +452,19 @@ namespace JollyCSharpFormatter
                 });
         }
 
+        private static bool IsXaml(string path)
+        {
+            return path.EndsWith(".xaml", StringComparison.OrdinalIgnoreCase);
+        }
+
+        private static bool IsSource(string path)
+        {
+            return IsXaml(path) || path.EndsWith(".cs", StringComparison.OrdinalIgnoreCase);
+        }
+
         private static IEnumerable<string> Scan(string folder)
         {
-            foreach (var file in Directory.EnumerateFiles(folder, "*.cs"))
+            foreach (var file in Directory.EnumerateFiles(folder).Where(IsSource))
                 if (!file.EndsWith(".g.cs", StringComparison.OrdinalIgnoreCase) && !file.EndsWith(".g.i.cs", StringComparison.OrdinalIgnoreCase) && !file.EndsWith(".designer.cs", StringComparison.OrdinalIgnoreCase))
                     yield return file;
 
@@ -490,7 +502,7 @@ namespace JollyCSharpFormatter
                         path
                     }).OrderBy(x => x))
                     {
-                        if (!file.EndsWith(".cs", StringComparison.OrdinalIgnoreCase) || !seen.Add(Path.GetFullPath(file)))
+                        if (!IsSource(file) || !seen.Add(Path.GetFullPath(file)))
                             continue;
 
                         try
@@ -588,8 +600,9 @@ namespace JollyCSharpFormatter
 
             var dialog = new SaveFileDialog
             {
-                Filter = "C# files (*.cs)|*.cs",
-                FileName = Path.GetFileName(file.Path) ?? "Formatted.cs"
+                Filter = IsXaml(file.Path ?? file.Label) ? "XAML files (*.xaml)|*.xaml" : "C# files (*.cs)|*.cs",
+                DefaultExt = IsXaml(file.Path ?? file.Label) ? ".xaml" : ".cs",
+                FileName = Path.GetFileName(file.Path) ?? file.Label
             };
 
             if (dialog.ShowDialog() != true)
@@ -614,6 +627,16 @@ namespace JollyCSharpFormatter
 
             if (file.Path == path && File.ReadAllText(path) != file.Saved)
                 throw new IOException("File changed on disk: " + path);
+
+            if (File.Exists(path) && File.ReadAllText(path) == file.Formatted.Text)
+            {
+                file.Path = path;
+                file.Saved = file.Formatted.Text;
+                file.Original.Text = file.Saved;
+                file.Stale = false;
+                UpdateHeader(file);
+                return;
+            }
 
             if (BackupOption.IsChecked == true && File.Exists(path))
                 File.Copy(path, path + "." + Guid.NewGuid().ToString("N") + ".bak");

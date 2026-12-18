@@ -243,3 +243,8 @@ Compare the converted Roslyn syntax tree directly, preserve original comments an
 ### 1.1.2 structural validation
 
 Compares syntax kinds, ordered children, token text and missing-token state independently of trivia. Existing token, comment and syntax diagnostics checks remain mandatory. Structural failures report the exact tree path and mismatch.
+
+
+## XAML formatting and optional backups
+
+Open, drag and drop, or recursively scan folders for `.cs` and `.xaml` files. XAML element attributes are collapsed onto the declaration line without a line-length limit. Existing element indentation, text content, comments, CDATA and quoted attribute values are preserved. XML syntax is validated before and after formatting; WPF-specific compilation is not performed. C# options do not affect XAML. The **Backup originals before saving** checkbox is off by default and applies to individual and batch saves. Enable it to create a unique `.bak` copy before overwriting a changed existing file.

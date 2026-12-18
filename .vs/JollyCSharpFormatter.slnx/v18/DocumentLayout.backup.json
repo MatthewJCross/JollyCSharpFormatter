@@ -1,34 +1,34 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "F:\\Current Projects\\JollyCSharpFormatter\\",
+  "WorkspaceRootPath": "F:\\JollyProjects\\In Git\\JollyCSharpFormatter\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{6824067D-4B9F-5A36-7E38-FDB86630C06E}|JollyCSharpFormatter.csproj|f:\\current projects\\jollycsharpformatter\\controls\\codeeditor.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6824067D-4B9F-5A36-7E38-FDB86630C06E}|JollyCSharpFormatter.csproj|solutionrelative:controls\\codeeditor.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{6824067D-4B9F-5A36-7E38-FDB86630C06E}|JollyCSharpFormatter.csproj|f:\\jollyprojects\\in git\\jollycsharpformatter\\formatting\\xamlformatter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6824067D-4B9F-5A36-7E38-FDB86630C06E}|JollyCSharpFormatter.csproj|solutionrelative:formatting\\xamlformatter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{6824067D-4B9F-5A36-7E38-FDB86630C06E}|JollyCSharpFormatter.csproj|f:\\current projects\\jollycsharpformatter\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{6824067D-4B9F-5A36-7E38-FDB86630C06E}|JollyCSharpFormatter.csproj|solutionrelative:mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{6824067D-4B9F-5A36-7E38-FDB86630C06E}|JollyCSharpFormatter.csproj|f:\\current projects\\jollycsharpformatter\\jollycsharpformatter.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
-      "RelativeMoniker": "D:0:0:{6824067D-4B9F-5A36-7E38-FDB86630C06E}|JollyCSharpFormatter.csproj|solutionrelative:jollycsharpformatter.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{6824067D-4B9F-5A36-7E38-FDB86630C06E}|JollyCSharpFormatter.csproj|f:\\current projects\\jollycsharpformatter\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6824067D-4B9F-5A36-7E38-FDB86630C06E}|JollyCSharpFormatter.csproj|solutionrelative:mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{6824067D-4B9F-5A36-7E38-FDB86630C06E}|JollyCSharpFormatter.csproj|f:\\current projects\\jollycsharpformatter\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{6824067D-4B9F-5A36-7E38-FDB86630C06E}|JollyCSharpFormatter.csproj|solutionrelative:app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{6824067D-4B9F-5A36-7E38-FDB86630C06E}|JollyCSharpFormatter.csproj|f:\\current projects\\jollycsharpformatter\\formatting\\csharpformatter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{6824067D-4B9F-5A36-7E38-FDB86630C06E}|JollyCSharpFormatter.csproj|f:\\jollyprojects\\in git\\jollycsharpformatter\\formatting\\csharpformatter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{6824067D-4B9F-5A36-7E38-FDB86630C06E}|JollyCSharpFormatter.csproj|solutionrelative:formatting\\csharpformatter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{6824067D-4B9F-5A36-7E38-FDB86630C06E}|JollyCSharpFormatter.csproj|f:\\current projects\\jollycsharpformatter\\formatting\\formatteroptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{6824067D-4B9F-5A36-7E38-FDB86630C06E}|JollyCSharpFormatter.csproj|f:\\jollyprojects\\in git\\jollycsharpformatter\\formatting\\formatteroptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{6824067D-4B9F-5A36-7E38-FDB86630C06E}|JollyCSharpFormatter.csproj|solutionrelative:formatting\\formatteroptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6824067D-4B9F-5A36-7E38-FDB86630C06E}|JollyCSharpFormatter.csproj|f:\\jollyprojects\\in git\\jollycsharpformatter\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{6824067D-4B9F-5A36-7E38-FDB86630C06E}|JollyCSharpFormatter.csproj|solutionrelative:mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6824067D-4B9F-5A36-7E38-FDB86630C06E}|JollyCSharpFormatter.csproj|f:\\jollyprojects\\in git\\jollycsharpformatter\\controls\\codeeditor.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6824067D-4B9F-5A36-7E38-FDB86630C06E}|JollyCSharpFormatter.csproj|solutionrelative:controls\\codeeditor.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6824067D-4B9F-5A36-7E38-FDB86630C06E}|JollyCSharpFormatter.csproj|f:\\jollyprojects\\in git\\jollycsharpformatter\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6824067D-4B9F-5A36-7E38-FDB86630C06E}|JollyCSharpFormatter.csproj|solutionrelative:mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6824067D-4B9F-5A36-7E38-FDB86630C06E}|JollyCSharpFormatter.csproj|f:\\jollyprojects\\in git\\jollycsharpformatter\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{6824067D-4B9F-5A36-7E38-FDB86630C06E}|JollyCSharpFormatter.csproj|solutionrelative:app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     }
   ],
   "DocumentGroupContainers": [
@@ -51,86 +51,93 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "CodeEditor.xaml.cs",
-              "DocumentMoniker": "F:\\Current Projects\\JollyCSharpFormatter\\Controls\\CodeEditor.xaml.cs",
-              "RelativeDocumentMoniker": "Controls\\CodeEditor.xaml.cs",
-              "ToolTip": "F:\\Current Projects\\JollyCSharpFormatter\\Controls\\CodeEditor.xaml.cs",
-              "RelativeToolTip": "Controls\\CodeEditor.xaml.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Title": "XamlFormatter.cs",
+              "DocumentMoniker": "F:\\JollyProjects\\In Git\\JollyCSharpFormatter\\Formatting\\XamlFormatter.cs",
+              "RelativeDocumentMoniker": "Formatting\\XamlFormatter.cs",
+              "ToolTip": "F:\\JollyProjects\\In Git\\JollyCSharpFormatter\\Formatting\\XamlFormatter.cs",
+              "RelativeToolTip": "Formatting\\XamlFormatter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAA0AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-06T16:05:29.703Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "JollyCSharpFormatter",
-              "DocumentMoniker": "F:\\Current Projects\\JollyCSharpFormatter\\JollyCSharpFormatter.csproj",
-              "RelativeDocumentMoniker": "JollyCSharpFormatter.csproj",
-              "ToolTip": "F:\\Current Projects\\JollyCSharpFormatter\\JollyCSharpFormatter.csproj",
-              "RelativeToolTip": "JollyCSharpFormatter.csproj",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-09-11T06:53:18.716Z"
+              "WhenOpened": "2026-12-15T18:17:30.725Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
               "DocumentIndex": 4,
-              "Title": "App.xaml",
-              "DocumentMoniker": "F:\\Current Projects\\JollyCSharpFormatter\\App.xaml",
-              "RelativeDocumentMoniker": "App.xaml",
-              "ToolTip": "F:\\Current Projects\\JollyCSharpFormatter\\App.xaml",
-              "RelativeToolTip": "App.xaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-09-11T06:36:21.006Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "MainWindow.xaml",
-              "DocumentMoniker": "F:\\Current Projects\\JollyCSharpFormatter\\MainWindow.xaml",
-              "RelativeDocumentMoniker": "MainWindow.xaml",
-              "ToolTip": "F:\\Current Projects\\JollyCSharpFormatter\\MainWindow.xaml",
-              "RelativeToolTip": "MainWindow.xaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-09-10T15:56:43.996Z",
-              "EditorCaption": ""
+              "Title": "CodeEditor.xaml.cs",
+              "DocumentMoniker": "F:\\JollyProjects\\In Git\\JollyCSharpFormatter\\Controls\\CodeEditor.xaml.cs",
+              "RelativeDocumentMoniker": "Controls\\CodeEditor.xaml.cs",
+              "ToolTip": "F:\\JollyProjects\\In Git\\JollyCSharpFormatter\\Controls\\CodeEditor.xaml.cs",
+              "RelativeToolTip": "Controls\\CodeEditor.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-06T16:05:29.703Z",
+              "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
               "DocumentIndex": 6,
-              "Title": "FormatterOptions.cs",
-              "DocumentMoniker": "F:\\Current Projects\\JollyCSharpFormatter\\Formatting\\FormatterOptions.cs",
-              "RelativeDocumentMoniker": "Formatting\\FormatterOptions.cs",
-              "ToolTip": "F:\\Current Projects\\JollyCSharpFormatter\\Formatting\\FormatterOptions.cs",
-              "RelativeToolTip": "Formatting\\FormatterOptions.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAsAAAAxAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-09-10T10:11:53.427Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "CSharpFormatter.cs",
-              "DocumentMoniker": "F:\\Current Projects\\JollyCSharpFormatter\\Formatting\\CSharpFormatter.cs",
-              "RelativeDocumentMoniker": "Formatting\\CSharpFormatter.cs",
-              "ToolTip": "F:\\Current Projects\\JollyCSharpFormatter\\Formatting\\CSharpFormatter.cs",
-              "RelativeToolTip": "Formatting\\CSharpFormatter.cs",
-              "ViewState": "AgIAAF8AAAAAAAAAAAAcwGMAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-09-10T09:50:01.794Z"
+              "Title": "App.xaml",
+              "DocumentMoniker": "F:\\JollyProjects\\In Git\\JollyCSharpFormatter\\App.xaml",
+              "RelativeDocumentMoniker": "App.xaml",
+              "ToolTip": "F:\\JollyProjects\\In Git\\JollyCSharpFormatter\\App.xaml",
+              "RelativeToolTip": "App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-09-11T06:36:21.006Z",
+              "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
               "DocumentIndex": 3,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "F:\\JollyProjects\\In Git\\JollyCSharpFormatter\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "MainWindow.xaml",
+              "ToolTip": "F:\\JollyProjects\\In Git\\JollyCSharpFormatter\\MainWindow.xaml",
+              "RelativeToolTip": "MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-09-10T15:56:43.996Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FormatterOptions.cs",
+              "DocumentMoniker": "F:\\JollyProjects\\In Git\\JollyCSharpFormatter\\Formatting\\FormatterOptions.cs",
+              "RelativeDocumentMoniker": "Formatting\\FormatterOptions.cs",
+              "ToolTip": "F:\\JollyProjects\\In Git\\JollyCSharpFormatter\\Formatting\\FormatterOptions.cs",
+              "RelativeToolTip": "Formatting\\FormatterOptions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAsAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-10T10:11:53.427Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CSharpFormatter.cs",
+              "DocumentMoniker": "F:\\JollyProjects\\In Git\\JollyCSharpFormatter\\Formatting\\CSharpFormatter.cs",
+              "RelativeDocumentMoniker": "Formatting\\CSharpFormatter.cs",
+              "ToolTip": "F:\\JollyProjects\\In Git\\JollyCSharpFormatter\\Formatting\\CSharpFormatter.cs",
+              "RelativeToolTip": "Formatting\\CSharpFormatter.cs",
+              "ViewState": "AgIAAG0BAAAAAAAAAAAQwGMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-10T09:50:01.794Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
               "Title": "MainWindow.xaml.cs",
-              "DocumentMoniker": "F:\\Current Projects\\JollyCSharpFormatter\\MainWindow.xaml.cs",
+              "DocumentMoniker": "F:\\JollyProjects\\In Git\\JollyCSharpFormatter\\MainWindow.xaml.cs",
               "RelativeDocumentMoniker": "MainWindow.xaml.cs",
-              "ToolTip": "F:\\Current Projects\\JollyCSharpFormatter\\MainWindow.xaml.cs",
+              "ToolTip": "F:\\JollyProjects\\In Git\\JollyCSharpFormatter\\MainWindow.xaml.cs",
               "RelativeToolTip": "MainWindow.xaml.cs",
               "ViewState": "AgIAAAgAAAAAAAAAAAApwBYAAAAVAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-09-10T09:47:35.868Z"
+              "WhenOpened": "2026-09-10T09:47:35.868Z",
+              "OwnerCaption": "%2"
             }
           ]
         }

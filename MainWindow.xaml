@@ -127,7 +127,7 @@
                             <Button Content="Revert" Click="Revert_Click"/>
                             <Button Content="Revert all" Click="RevertAll_Click"/>
                         </WrapPanel>
-                        <CheckBox x:Name="BackupOption" Content="Backup before saving" IsChecked="True"  Foreground="SteelBlue" Margin="0,4,0,4"/>
+                        <CheckBox x:Name="BackupOption" Content="Backup originals before saving" IsChecked="False"  Foreground="SteelBlue" Margin="0,4,0,4"/>
                     </StackPanel>
                     <TreeView x:Name="Explorer" Background="#151515" Foreground="#E8E8E8" SelectedItemChanged="Explorer_SelectedItemChanged"/>
                 </DockPanel>
@@ -146,7 +146,7 @@
 
             <!-- Status Bar -->
             <DockPanel Grid.Row="3" Margin="0,10,0,0">
-                <TextBlock x:Name="FileNameText" Text="Drop a .cs file here" VerticalAlignment="Center"/>
+                <TextBlock x:Name="FileNameText" Text="Drop a .cs or .xaml file here" VerticalAlignment="Center"/>
                 <TextBlock x:Name="StatusText" DockPanel.Dock="Right" Text="Ready" VerticalAlignment="Center" Margin="8,0,0,0"/>
             </DockPanel>
         </Grid>
